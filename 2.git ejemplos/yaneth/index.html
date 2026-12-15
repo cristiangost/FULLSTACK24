@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Explora una ruta práctica para aprender Java desde cero y crear tu primera API con Spring Boot.">
+    <title>JavaLab | Cursos de Java</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+    <a class="skip" href="#inicio">Ir al contenido yaneth</a>
+    <header class="header">
+        <div class="shell header-inner">
+            <a class="brand" href="#inicio"><span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+                Java<span>Lab</span></a>
+            <nav aria-label="Navegación principal">
+                <a href="#cursos">Cursos</a>
+                <a href="#practica">Práctica</a>
+                <a href="#preguntas">Preguntas</a>
+            </nav>
+            <a class="button button-small" href="#cursos">Explorar cursos</a>
+        </div>
+    </header>
+    <main id="inicio">
+        <section class="hero shell" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span aria-hidden="true"></span> Formación en desarrollo backend</p>
+                <h1 id="hero-title">Domina Java.<br><em>Crea con código.</em></h1>
+                <p class="hero-description">Empieza con tu primer programa y avanza hasta crear una API con Spring Boot.
+                    Practica con un proyecto en cada etapa.</p>
+                <div class="actions">
+                    <a class="button" href="#cursos">Ver los cursos</a>
+                    <a class="button button-outline" href="#practica">Probar un ejercicio</a>
+                </div>
+            </div>
+            <figure class="hero-art" aria-hidden="true">
+                <img src="java-hero.png" alt="" width="1536" height="1024">
+            </figure>
+        </section>
+
+        <div class="shell topics" aria-label="Temas de la ruta">
+            <span><b aria-hidden="true">{ }</b> Fundamentos de Java</span>
+            <span><b aria-hidden="true">◈</b> Orientación a objetos</span>
+            <span><b aria-hidden="true">▤</b> APIs con Spring Boot</span>
+        </div>
+
+        <section class="shell section" id="cursos" aria-labelledby="courses-title">
+            <p class="eyebrow">Catálogo de cursos</p>
+            <h2 id="courses-title">Tu ruta en Java</h2>
+            <p class="section-description">Elige el curso que corresponde a tu nivel y consulta su temario.</p>
+            <div class="course-grid">
+                <article class="course">
+                    <div class="course-top"><span class="course-icon" aria-hidden="true">&gt;_</span><span
+                            class="level">Principiante</span></div>
+                    <h3>Java desde cero</h3>
+                    <p>Domina variables, condicionales, bucles y métodos mientras creas tus primeros programas.</p>
+                    <button class="course-link" type="button" data-course="fundamentos" aria-haspopup="dialog">Ver
+                        temario</button>
+                </article>
+                <article class="course">
+                    <div class="course-top"><span class="course-icon" aria-hidden="true">{ }</span><span
+                            class="level">Intermedio</span></div>
+                    <h3>Java orientado a objetos</h3>
+                    <p>Organiza tu código con clases, interfaces y colecciones para construir aplicaciones más fáciles
+                        de ampliar.</p>
+                    <button class="course-link" type="button" data-course="objetos" aria-haspopup="dialog">Ver
+                        temario</button>
+                </article>
+                <article class="course">
+                    <div class="course-top"><span class="course-icon" aria-hidden="true">▤</span><span
+                            class="level">Avanzado</span></div>
+                    <h3>Spring Boot y APIs REST</h3>
+                    <p>Crea una API REST, valida peticiones y guarda datos con Spring Data JPA.</p>
+                    <button class="course-link" type="button" data-course="spring" aria-haspopup="dialog">Ver
+                        temario</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="shell section practice" id="practica" aria-labelledby="practice-title">
+            <div>
+                <p class="eyebrow">Ejercicio de inicio</p>
+                <h2 id="practice-title">Tu primer programa</h2>
+                <p class="section-description">Observa cómo Java usa <code>System.out.println</code> para imprimir un
+                    mensaje en la consola.</p>
+            </div>
+            <div class="editor">
+                <div class="editor-header"><span>Main.java</span><button type="button" class="run" aria-expanded="false"
+                        aria-controls="console">Ver salida</button></div>
+                <pre><code><span class="keyword">public class</span> Main {
+  <span class="keyword">public static void</span> main(String[] args) {
+    System.out.println(<span class="string">"¡Hola, Java!"</span>);
+  }
+}</code></pre>
+                <div id="console" class="console" hidden><span>Salida esperada</span><code>¡Hola, Java!</code></div>
+            </div>
+        </section>
+
+        <section class="shell section faq" id="preguntas" aria-labelledby="faq-title">
+            <h2 id="faq-title">Preguntas frecuentes</h2>
+            <details>
+                <summary>¿Necesito saber programar para empezar?</summary>
+                <p>Java desde cero empieza con la estructura de un programa y los tipos de datos básicos.</p>
+            </details>
+            <details>
+                <summary>¿Qué necesito instalar para practicar?</summary>
+                <p>Un JDK para compilar y ejecutar Java, y un editor de código o un entorno de desarrollo como IntelliJ
+                    IDEA.</p>
+            </details>
+            <details>
+                <summary>¿En qué orden debo seguir los cursos?</summary>
+                <p>Empieza con Java desde cero, sigue con orientación a objetos y termina con Spring Boot. Si ya
+                    utilizas clases, interfaces y colecciones, puedes pasar directamente al curso de APIs.</p>
+            </details>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="shell footer-inner"><a class="brand" href="#inicio"><span class="brand-icon"
+                    aria-hidden="true">&lt;/&gt;</span> Java<span>Lab</span></a><a href="#cursos">Volver a los
+                cursos</a></div>
+    </footer>
+
+    <dialog id="temario" aria-labelledby="dialog-title">
+        <form method="dialog"><button class="close" type="submit" aria-label="Cerrar temario" autofocus>×</button>
+        </form>
+        <p class="eyebrow">Temario</p>
+        <h2 id="dialog-title"></h2>
+        <ul id="dialog-topics"></ul>
+        <h3>Proyecto práctico</h3>
+        <p id="dialog-project"></p>
+    </dialog>
+</body>
+
+</html>
