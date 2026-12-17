@@ -262,12 +262,12 @@ function initNewsletterForm() {
 
     if (!isValidEmail(email)) {
       hint.textContent = "Por favor ingresa un correo válido.";
-      hint.style.color = "#f87171";
+      hint.style.color = "#dc2626";
       return;
     }
 
     hint.textContent = "¡Listo! Revisa tu bandeja para confirmar tu suscripción.";
-    hint.style.color = "#34d399";
+    hint.style.color = "#059669";
     form.reset();
     showToast("Suscripción confirmada al boletín semanal de Java.");
   });
